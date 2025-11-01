@@ -1,0 +1,27 @@
+# תיקיות קומפילציה
+bin/
+obj/
+
+# קבצי Visual Studio אישיים
+*.suo
+*.user
+*.userosscache
+
+# תיקיות IDE נוספות
+.vscode/
+.idea/
+.vs/
+
+# קבצים רגישים או סודיים
+appsettings.Secret.json
+*.key
+*.pem
+
+# תוצרים ביניים וקבצי build
+*.dll
+*.exe
+*.pdb
+
+# קבצי מערכת
+.DS_Store
+Thumbs.db
